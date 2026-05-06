@@ -29,14 +29,14 @@ export const Route = createRootRoute({
     meta: [
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
-      { title: "Lovable App" },
-      { name: "description", content: "Lovable Generated Project" },
-      { name: "author", content: "Lovable" },
-      { property: "og:title", content: "Lovable App" },
-      { property: "og:description", content: "Lovable Generated Project" },
+      { title: "MegaFit Gym · Gimnasio en Barranquilla" },
+      { name: "description", content: "Transforma tu cuerpo. Cambia tu vida. Gimnasio 4.7 estrellas con entrenadores certificados en el barrio Suroccidente." },
+      { name: "author", content: "MegaFit Gym" },
+      { property: "og:title", content: "MegaFit Gym · Gimnasio en Barranquilla" },
+      { property: "og:description", content: "Transforma tu cuerpo. Cambia tu vida. Gimnasio 4.7 estrellas con entrenadores certificados en el barrio Suroccidente." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@Lovable" },
+      { name: "twitter:site", content: "@MegaFitGym" },
     ],
     links: [
       {
@@ -52,7 +52,7 @@ export const Route = createRootRoute({
 
 function RootShell({ children }: { children: React.ReactNode }) {
   return (
-    <html lang="en">
+    <html lang="es">
       <head>
         <HeadContent />
       </head>

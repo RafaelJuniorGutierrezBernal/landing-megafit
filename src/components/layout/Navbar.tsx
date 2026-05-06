@@ -12,11 +12,11 @@ export function Navbar() {
   const secondPart = nameParts.slice(1).join(" ") || "";
 
   return (
-    <header className="sticky top-0 z-40 backdrop-blur-md bg-background/80 border-b border-border/60">
+    <header className="sticky top-0 z-40 backdrop-blur-md bg-background/80 border-b border-border/40">
       <div className="mx-auto max-w-7xl px-5 lg:px-8 h-18 flex items-center justify-between py-3">
         <a href="#inicio" className="flex items-center gap-2">
           <img src={logo} alt={`${siteConfig.name} logo`} width={40} height={40} className="h-10 w-10" />
-          <span className="font-display font-extrabold text-xl text-navy">
+          <span className="font-display font-extrabold text-2xl text-foreground tracking-wider">
             {firstPart} <span className="text-primary">{secondPart}</span>
           </span>
         </a>
@@ -25,7 +25,7 @@ export function Navbar() {
             <a
               key={l.href}
               href={l.href}
-              className="text-sm font-semibold text-navy/80 hover:text-primary transition-colors"
+              className="text-sm font-semibold text-foreground/70 hover:text-primary transition-colors uppercase tracking-wider"
             >
               {l.label}
             </a>
@@ -40,7 +40,7 @@ export function Navbar() {
           {siteConfig.hero.ctaPrimary}
         </a>
         <button
-          className="md:hidden p-2 text-navy"
+          className="md:hidden p-2 text-foreground"
           onClick={() => setOpen(!open)}
           aria-label="Menu"
         >
@@ -55,7 +55,7 @@ export function Navbar() {
                 key={l.href}
                 href={l.href}
                 onClick={() => setOpen(false)}
-                className="py-2 font-semibold text-navy"
+                className="py-2 font-semibold text-foreground uppercase tracking-wider"
               >
                 {l.label}
               </a>
