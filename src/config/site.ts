@@ -4,7 +4,7 @@ export const siteConfig = {
   slogan: "Transforma tu cuerpo. Cambia tu vida.",
   description: "El mejor gimnasio del Suroccidente de Barranquilla. Entrenadores certificados, máquinas modernas y clases grupales para todos los niveles.",
   titleSEO: "MegaFit Gym · Gimnasio en Barranquilla",
-  descriptionSEO: "Transforma tu cuerpo. Cambia tu vida. Gimnasio 4.7 estrellas con entrenadores certificados en el barrio Suroccidente.",
+  descriptionSEO: "Transforma tu cuerpo. Cambia tu vida. Gimnasio con entrenadores certificados en el barrio Suroccidente.",
 
   // Contacto
   contact: {
@@ -33,16 +33,12 @@ export const siteConfig = {
 
   // Hero Section
   hero: {
-    badge: "Calificación 4.7 estrellas · 95 opiniones en Google",
     titlePart1: "Transforma tu cuerpo.",
     titlePart2: "Cambia tu vida.",
     subtitle: "El mejor gimnasio del Suroccidente de Barranquilla. Entrenadores certificados y máquinas modernas para todos los niveles.",
     ctaPrimary: "¡Empieza hoy!",
     ctaSecondary: "Ver servicios",
-    stats: "+95 opiniones",
-    statsText: "de clientes satisfechos",
     floatingBadge1: { icon: "💪", title: "Entrenadores certificados", subtitle: "Listos para guiarte" },
-    floatingBadge2: { icon: "⭐", title: "4.7 en Google" },
   },
 
   // Services Section
@@ -66,11 +62,6 @@ export const siteConfig = {
     title: "Más que un gym, tu comunidad",
     items: [
       {
-        icon: "⭐",
-        title: "4.7 estrellas en Google",
-        desc: "95 opiniones de clientes reales que confían en nuestro servicio y resultados.",
-      },
-      {
         icon: "🕐",
         title: "Horario amplio",
         desc: "Abierto hasta las 9 p.m. de lunes a viernes para que nunca pierdas tu entrenamiento.",
@@ -81,14 +72,6 @@ export const siteConfig = {
         desc: "Capacitados para resolver tus dudas y guiarte hacia tus metas.",
       },
     ],
-  },
-
-  // Testimonial Section
-  testimonial: {
-    quote: "El mejor gimnasio del barrio El Silencio y sus alrededores. Excelente infraestructura, entrenadores capacitados y clases grupales increíbles. El horario es muy cómodo para no dejar de asistir.",
-    authorInitials: "JP",
-    authorName: "Julio Pino",
-    authorRole: "Cliente · Barranquilla",
   },
 
   // Footer

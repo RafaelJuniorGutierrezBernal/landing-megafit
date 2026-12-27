@@ -1,6 +1,6 @@
-import heroImg from "@/assets/hero-clinic.jpg";
+import heroImg from "@/assets/hero-gym.jpg";
 import { siteConfig } from "@/config/site";
-import { Star, Sparkles } from "lucide-react";
+import { Sparkles } from "lucide-react";
 
 export function Hero() {
   return (
@@ -12,11 +12,7 @@ export function Hero() {
 
       <div className="relative mx-auto max-w-7xl px-5 lg:px-8 py-20 lg:py-32 grid lg:grid-cols-2 gap-12 items-center">
         <div className="animate-fade-up">
-          <div className="inline-flex items-center gap-2 rounded-full bg-white/5 backdrop-blur-sm px-4 py-1.5 text-sm font-semibold text-accent border border-accent/20 shadow-sm">
-            <Star size={16} className="fill-accent text-accent" />
-            {siteConfig.hero.badge}
-          </div>
-          <h1 className="mt-6 font-display font-extrabold text-6xl md:text-7xl lg:text-8xl leading-[0.95] tracking-wider">
+          <h1 className="font-display font-extrabold text-6xl md:text-7xl lg:text-8xl leading-[0.95] tracking-wider">
             {siteConfig.hero.titlePart1}
             <br />
             <span className="text-primary">{siteConfig.hero.titlePart2}</span>
@@ -40,19 +36,6 @@ export function Hero() {
               {siteConfig.hero.ctaSecondary}
             </a>
           </div>
-          <div className="mt-12 flex items-center gap-6 text-sm text-foreground/50">
-            <div className="flex -space-x-2">
-              {[1, 2, 3, 4].map((i) => (
-                <div
-                  key={i}
-                  className="w-9 h-9 rounded-full border-2 border-background bg-gradient-to-br from-primary to-accent"
-                />
-              ))}
-            </div>
-            <p>
-              <span className="font-bold text-foreground">{siteConfig.hero.stats}</span> {siteConfig.hero.statsText}
-            </p>
-          </div>
         </div>
 
         <div className="relative animate-fade-up" style={{ animationDelay: "120ms" }}>
@@ -73,10 +56,6 @@ export function Hero() {
               <div className="font-bold text-foreground">{siteConfig.hero.floatingBadge1.title}</div>
               <div className="text-xs text-muted-foreground">{siteConfig.hero.floatingBadge1.subtitle}</div>
             </div>
-          </div>
-          <div className="absolute -top-4 -right-4 bg-card/90 backdrop-blur-md rounded-2xl shadow-card p-3 flex items-center gap-2 border border-white/10">
-            <span className="text-xl">{siteConfig.hero.floatingBadge2.icon}</span>
-            <span className="text-sm font-bold text-foreground">{siteConfig.hero.floatingBadge2.title}</span>
           </div>
         </div>
       </div>

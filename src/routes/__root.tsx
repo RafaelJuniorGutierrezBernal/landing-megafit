@@ -30,13 +30,12 @@ export const Route = createRootRoute({
       { charSet: "utf-8" },
       { name: "viewport", content: "width=device-width, initial-scale=1" },
       { title: "MegaFit Gym · Gimnasio en Barranquilla" },
-      { name: "description", content: "Transforma tu cuerpo. Cambia tu vida. Gimnasio 4.7 estrellas con entrenadores certificados en el barrio Suroccidente." },
+      { name: "description", content: "Transforma tu cuerpo. Cambia tu vida. Gimnasio con entrenadores certificados en el barrio Suroccidente." },
       { name: "author", content: "MegaFit Gym" },
       { property: "og:title", content: "MegaFit Gym · Gimnasio en Barranquilla" },
-      { property: "og:description", content: "Transforma tu cuerpo. Cambia tu vida. Gimnasio 4.7 estrellas con entrenadores certificados en el barrio Suroccidente." },
+      { property: "og:description", content: "Transforma tu cuerpo. Cambia tu vida. Gimnasio con entrenadores certificados en el barrio Suroccidente." },
       { property: "og:type", content: "website" },
       { name: "twitter:card", content: "summary" },
-      { name: "twitter:site", content: "@MegaFitGym" },
     ],
     links: [
       {
